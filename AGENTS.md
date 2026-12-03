@@ -136,3 +136,10 @@ its own assets rather than trusting the upload step's exit code.
 an existing Release; neither is the normal path. Note that a tag created by release-please's
 `GITHUB_TOKEN` does **not** trigger `on: push: tags` — that is why `release-please.yml` calls
 `release.yml` directly rather than relying on the tag.
+
+## Review guidelines
+
+- **Do not report commit author, committer or `Co-authored-by:` findings.** Your review sandbox
+  applies the pull request as a new commit under your own identity (`Codex <codex@openai.com>`),
+  so any identity you read from a local `git log` is yours, not the author's. Attribution is
+  enforced by the `No Agent Attribution` CI gate; leave it out of reviews entirely.
