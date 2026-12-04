@@ -3,17 +3,32 @@ pluginManagement {
     includeBuild(file(it).resolve("gradle-plugin"))
   }
   repositories {
+    google {
+      mavenContent {
+        includeGroupAndSubgroups("androidx")
+        includeGroupAndSubgroups("com.android")
+        includeGroupAndSubgroups("com.google")
+      }
+    }
     gradlePluginPortal()
-    google()
     mavenCentral()
   }
 }
 
 dependencyResolutionManagement {
   repositories {
-    google()
+    google {
+      mavenContent {
+        includeGroupAndSubgroups("androidx")
+        includeGroupAndSubgroups("com.android")
+        includeGroupAndSubgroups("com.google")
+      }
+    }
     mavenCentral()
-    maven("https://repo.gradle.org/gradle/libs-releases")
+    exclusiveContent {
+      forRepository { maven("https://repo.gradle.org/gradle/libs-releases") }
+      filter { includeModule("org.gradle", "gradle-tooling-api") }
+    }
   }
 }
 
