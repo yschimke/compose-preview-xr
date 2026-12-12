@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.8](https://github.com/yschimke/compose-preview-xr/compare/v2.0.7...v2.0.8) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency androidx.compose:compose-bom to v2026.12.00 ([#178](https://github.com/yschimke/compose-preview-xr/issues/178)) ([ea09f17](https://github.com/yschimke/compose-preview-xr/commit/ea09f17a6210a5c2126fcd0dac9ecb2844512844))
+* **deps:** update dependency ee.schimke.composeai:data-render-core to v3.48.0 ([#182](https://github.com/yschimke/compose-preview-xr/issues/182)) ([adf344b](https://github.com/yschimke/compose-preview-xr/commit/adf344bcc3fc7822aac77e3e2d12d2c429443b52))
+* **deps:** update dependency ee.schimke.composeai:renderer-android to v3.30.0 ([#183](https://github.com/yschimke/compose-preview-xr/issues/183)) ([d340bfa](https://github.com/yschimke/compose-preview-xr/commit/d340bfa00649bdd9c2b1693dc536823035c57457))
+* **deps:** update dependency ee.schimke.composeai:renderer-android to v3.30.2 ([#188](https://github.com/yschimke/compose-preview-xr/issues/188)) ([ea62353](https://github.com/yschimke/compose-preview-xr/commit/ea623531614bce7f2dfec53e9e3171fa085acb7f))
+* **deps:** update dependency ee.schimke.composeai:renderer-android to v3.30.3 ([#191](https://github.com/yschimke/compose-preview-xr/issues/191)) ([3b1fec7](https://github.com/yschimke/compose-preview-xr/commit/3b1fec715b70cb1c16655fc1e5f27125f0e052ec))
+* **deps:** update dependency ee.schimke.composeai:renderer-android to v3.30.4 ([#194](https://github.com/yschimke/compose-preview-xr/issues/194)) ([45bda7d](https://github.com/yschimke/compose-preview-xr/commit/45bda7d32fa7e053dbea8c37836384985f1c4443))
+* **deps:** update roborazzi to v1.81.0 ([#184](https://github.com/yschimke/compose-preview-xr/issues/184)) ([f2dd25a](https://github.com/yschimke/compose-preview-xr/commit/f2dd25a880e21893a1389483c2e9394658e95dd6))
+
 ## [2.0.7](https://github.com/yschimke/compose-preview-xr/compare/v2.0.6...v2.0.7) (2026-12-01)
 
 
